@@ -1,0 +1,23 @@
+body{
+  background:red;
+}
+strong{
+  color:white;
+}
+h1{
+  color:white;
+  text-aling: center;
+}
+img{
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+  margin-rigth: auto;
+}
+footer{
+  text-aling: center;
+  strong{
+    color: blue;
+  }
+}
